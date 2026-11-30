@@ -1452,6 +1452,67 @@ pub const SPECIAL_DAY_LIST: &[(Ymd, DayKind)] = &[
     (Ymd::new(2026, 10, 6), DayKind::NationalDayHoliday),
     (Ymd::new(2026, 10, 7), DayKind::NationalDayHoliday),
     (Ymd::new(2026, 10, 10), DayKind::NationalDayWorkday),
+    // 2027 年节假日安排
+    // https://www.gov.cn/zhengce/content/202611/content_7085101.htm
+    // 一、元旦：1月1日（周五）至3日（周日）放假，共3天。
+    (Ymd::new(2027, 1, 1), DayKind::NewYearsDayHoliday),
+    (Ymd::new(2027, 1, 2), DayKind::NewYearsDayHoliday),
+    (Ymd::new(2027, 1, 3), DayKind::NewYearsDayHoliday),
+    // 二、春节：2月5日（农历除夕、周五）至13日（农历正月初八、周六）放假调休，共9天。1月31日（周日）、2月14日（周日）上班。
+    (Ymd::new(2027, 1, 31), DayKind::SpringFestivalWorkday),
+    (Ymd::new(2027, 2, 5), DayKind::SpringFestivalHoliday),
+    (Ymd::new(2027, 2, 6), DayKind::SpringFestivalHoliday),
+    (Ymd::new(2027, 2, 7), DayKind::SpringFestivalHoliday),
+    (Ymd::new(2027, 2, 8), DayKind::SpringFestivalHoliday),
+    (Ymd::new(2027, 2, 9), DayKind::SpringFestivalHoliday),
+    (Ymd::new(2027, 2, 10), DayKind::SpringFestivalHoliday),
+    (Ymd::new(2027, 2, 11), DayKind::SpringFestivalHoliday),
+    (Ymd::new(2027, 2, 12), DayKind::SpringFestivalHoliday),
+    (Ymd::new(2027, 2, 13), DayKind::SpringFestivalHoliday),
+    (Ymd::new(2027, 2, 14), DayKind::SpringFestivalWorkday),
+    // 三、清明节：4月3日（周六）至5日（周一）放假，共3天。
+    (Ymd::new(2027, 4, 3), DayKind::ChingMingFestivalHoliday),
+    (Ymd::new(2027, 4, 4), DayKind::ChingMingFestivalHoliday),
+    (Ymd::new(2027, 4, 5), DayKind::ChingMingFestivalHoliday),
+    // 四、劳动节：5月1日（周六）至5日（周三）放假调休，共5天。5月8日（周六）上班。
+    (
+        Ymd::new(2027, 5, 1),
+        DayKind::InternationalWorkersDayHoliday,
+    ),
+    (
+        Ymd::new(2027, 5, 2),
+        DayKind::InternationalWorkersDayHoliday,
+    ),
+    (
+        Ymd::new(2027, 5, 3),
+        DayKind::InternationalWorkersDayHoliday,
+    ),
+    (
+        Ymd::new(2027, 5, 4),
+        DayKind::InternationalWorkersDayHoliday,
+    ),
+    (
+        Ymd::new(2027, 5, 5),
+        DayKind::InternationalWorkersDayHoliday,
+    ),
+    (
+        Ymd::new(2027, 5, 8),
+        DayKind::InternationalWorkersDayWorkday,
+    ),
+    // 五、端午节：6月9日（周三）放假，共1天。
+    (Ymd::new(2027, 6, 9), DayKind::DragonBoatFestivalHoliday),
+    // 六、中秋节：9月15日（周三）放假，共1天。
+    (Ymd::new(2027, 9, 15), DayKind::MidAutumnFestivalHoliday),
+    // 七、国庆节：10月1日（周五）至7日（周四）放假调休，共7天。9月26日（周日）、10月9日（周六）上班。
+    (Ymd::new(2027, 9, 26), DayKind::NationalDayWorkday),
+    (Ymd::new(2027, 10, 1), DayKind::NationalDayHoliday),
+    (Ymd::new(2027, 10, 2), DayKind::NationalDayHoliday),
+    (Ymd::new(2027, 10, 3), DayKind::NationalDayHoliday),
+    (Ymd::new(2027, 10, 4), DayKind::NationalDayHoliday),
+    (Ymd::new(2027, 10, 5), DayKind::NationalDayHoliday),
+    (Ymd::new(2027, 10, 6), DayKind::NationalDayHoliday),
+    (Ymd::new(2027, 10, 7), DayKind::NationalDayHoliday),
+    (Ymd::new(2027, 10, 9), DayKind::NationalDayWorkday),
 ];
 
 #[cfg(test)]
